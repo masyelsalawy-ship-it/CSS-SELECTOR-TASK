@@ -1,0 +1,77 @@
+/* 1. Basic Selectors */
+p, div, span {
+  padding: 10px;
+  margin: 8px;
+  border-radius: 8px;
+}
+
+* {
+  font-family: Arial;
+}
+
+p {
+  color: black;
+}
+
+.red {
+  color: red;
+}
+
+#title {
+  color: blue;
+  text-align: center;
+}
+
+h1, h2, h3 {
+  color: purple;
+}
+
+/* 2. Child Combinator > */
+
+.parent > * {
+  background-color: lightyellow;
+}
+
+.parent > p {
+  background-color: lightgreen;
+}
+
+.parent > div {
+  background-color: orange;
+}
+
+/* 3. Adjacent Sibling + */
+
+h2 + p {
+  background-color: pink;
+}
+
+.one + div {
+  background-color: lightblue;
+}
+
+/* 4. General Sibling ~ */
+
+.general h2 ~ p {
+  background-color: lightgray;
+}
+
+.special ~ div {
+  background-color: lightcoral;
+}
+
+.general h3 ~ span {
+  background-color: yellow;
+}
+
+/* 5. First and Last Child */
+
+.box :first-child {
+  background-color: green;
+  color: white;
+}
+
+.box :last-child {
+  background-color: red;
+  color: white;
+}

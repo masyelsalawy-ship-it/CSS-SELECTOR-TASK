@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Selectors</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1 id="title">CSS Selectors</h1>
+
+  <p>This is a paragraph.</p>
+  <p class="red">This paragraph is red.</p>
+
+  <!-- Child > -->
+  <div class="parent">
+    <p>Direct child p</p>
+    <p>Direct child p</p>
+    <div>
+      <p>Not direct p</p>
+    </div>
+    <div>Direct child div</div>
+  </div>
+
+  <!-- Adjacent + -->
+  <h2>My Title</h2>
+  <p>First p after h2</p>
+  <p>Second p after h2</p>
+
+  <div class="one">Div One</div>
+  <div>Div Two</div>
+  <div>Div Three</div>
+
+  <!-- General ~ -->
+  <div class="general">
+    <h2>Heading</h2>
+    <p>Paragraph 1</p>
+    <p>Paragraph 2</p>
+    <h3>Sub Heading</h3>
+    <span>Span 1</span>
+    <span>Span 2</span>
+  </div>
+
+  <div class="special">Special Div</div>
+  <div>Div after special</div>
+  <div>Div after special</div>
+
+  <!-- First and Last Child -->
+  <div class="box">
+    <p>Child 1</p>
+    <p>Child 2</p>
+    <p>Child 3</p>
+    <p>Child 4</p>
+    <p>Child 5</p>
+  </div>
+
+</body>
+</html>
